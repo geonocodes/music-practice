@@ -1,0 +1,8 @@
+{
+  "name": "music-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "한국어 음악 학습 웹앱 - 악보 읽기, 시창, 선율 편집, 코드 진행",
+  "type": "module",
+  "scripts": {"test": "node test.mjs"}
+}
